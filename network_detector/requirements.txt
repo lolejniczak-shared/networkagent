@@ -1,0 +1,5 @@
+mesop
+matplotlib
+google-cloud-pubsub
+google-cloud-spanner
+google-cloud-bigquery
